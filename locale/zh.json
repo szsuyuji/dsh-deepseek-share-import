@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek 分享导入",
+    "description": "把 chat.deepseek.com 的公开分享链接导入为某个工作区里的一个会话。点击侧栏底部、设置旁的「导入 DeepSeek 分享」，粘贴 https://chat.deepseek.com/share/<id> 并选择目标工作区，新会话就会出现在该工作区的会话列表里。Agent 也可以用 import_deepseek_share 工具执行同样的导入。只支持公开的 /share/<id> 链接；原对话中的联网搜索结果和附件不会带过来。链接由 Host 联网拉取并在本地保存，不会上传到别处。"
+  }
+}

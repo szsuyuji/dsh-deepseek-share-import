@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-share-import
+      name: '@local/dsh-deepseek-share-import'

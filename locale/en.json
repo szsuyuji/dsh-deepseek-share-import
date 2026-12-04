@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek share import",
+    "description": "Imports a public chat.deepseek.com share link as a stored session in a workspace. Click \"Import DeepSeek share\" beside Settings at the sidebar foot, paste https://chat.deepseek.com/share/<id>, and pick the target workspace; the new session appears in that workspace's session list. The agent can run the same import through the import_deepseek_share tool. Only public /share/<id> links work; web search results and attachments of the original conversation are not carried over. The Host fetches the share over the network and stores it locally; nothing is uploaded anywhere."
+  }
+}
